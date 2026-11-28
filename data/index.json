@@ -8,74 +8,11 @@
       "edgeCount": 0
     },
     {
-      "id": "ai-agent-book",
-      "title": "第1章 AI Agent 入门 · 索引卡",
-      "type": "canvas",
-      "nodeCount": 10,
-      "edgeCount": 0
-    },
-    {
-      "id": "审批通过 approve链路分析 20261018",
-      "title": "① HarnessApprovalCommandController#approve",
-      "type": "canvas",
-      "nodeCount": 26,
-      "edgeCount": 6
-    },
-    {
-      "id": "sendMessage 链路 20261016",
-      "title": "② AgentApi（trigger 门面）",
-      "type": "canvas",
-      "nodeCount": 19,
-      "edgeCount": 14
-    },
-    {
-      "id": "技术方案 sync-phone-component V2",
-      "title": "sync-phone-component",
-      "type": "canvas",
-      "nodeCount": 27,
-      "edgeCount": 9
-    },
-    {
-      "id": "智能体脚手架 LQ-000001",
-      "title": "当前主流的项目技术学习",
-      "type": "canvas",
-      "nodeCount": 14,
-      "edgeCount": 2
-    },
-    {
-      "id": "三级驱动结构 kich turn step 梳理 20261019",
-      "title": "ReactLoopAgent · 三级驱动 kick → turn → step",
-      "type": "canvas",
-      "nodeCount": 29,
-      "edgeCount": 12
-    },
-    {
       "id": "submit 链路 20261018",
       "title": "HarnessTaskController#submitTask 提交链路",
       "type": "canvas",
       "nodeCount": 32,
       "edgeCount": 11
-    },
-    {
-      "id": "advanced canvas",
-      "title": "advanced canvas",
-      "type": "canvas",
-      "nodeCount": 5,
-      "edgeCount": 2
-    },
-    {
-      "id": "AgentMessageFactory 代码实现 20261018",
-      "title": "AgentMessageFactory 策略树",
-      "type": "canvas",
-      "nodeCount": 38,
-      "edgeCount": 13
-    },
-    {
-      "id": "白板 canvas",
-      "title": "主体提供了一个无限大小的画布空间，可将卡片（note）、图片、链接、网页片段等元素自由摆放。",
-      "type": "canvas",
-      "nodeCount": 19,
-      "edgeCount": 9
     },
     {
       "id": "第2-1节_需求分析和架构设计 LQ-000001",
@@ -92,6 +29,76 @@
       "edgeCount": 0
     },
     {
+      "id": "三级驱动结构 kich turn step 梳理 20261019",
+      "title": "ReactLoopAgent · 三级驱动 kick → turn → step",
+      "type": "canvas",
+      "nodeCount": 29,
+      "edgeCount": 12
+    },
+    {
+      "id": "AgentMessageFactory 代码实现 20261018",
+      "title": "AgentMessageFactory 策略树",
+      "type": "canvas",
+      "nodeCount": 38,
+      "edgeCount": 13
+    },
+    {
+      "id": "advanced canvas",
+      "title": "advanced canvas",
+      "type": "canvas",
+      "nodeCount": 5,
+      "edgeCount": 2
+    },
+    {
+      "id": "智能体脚手架 LQ-000001",
+      "title": "当前主流的项目技术学习",
+      "type": "canvas",
+      "nodeCount": 14,
+      "edgeCount": 2
+    },
+    {
+      "id": "streamMessage链路 20261016",
+      "title": "💡 保活与防抖",
+      "type": "canvas",
+      "nodeCount": 16,
+      "edgeCount": 10
+    },
+    {
+      "id": "技术方案 sync-phone-component V2",
+      "title": "sync-phone-component",
+      "type": "canvas",
+      "nodeCount": 27,
+      "edgeCount": 9
+    },
+    {
+      "id": "审批通过 approve链路分析 20261018",
+      "title": "① HarnessApprovalCommandController#approve",
+      "type": "canvas",
+      "nodeCount": 26,
+      "edgeCount": 6
+    },
+    {
+      "id": "白板 canvas",
+      "title": "主体提供了一个无限大小的画布空间，可将卡片（note）、图片、链接、网页片段等元素自由摆放。",
+      "type": "canvas",
+      "nodeCount": 19,
+      "edgeCount": 9
+    },
+    {
+      "id": "ai-agent-book",
+      "title": "第1章 AI Agent 入门 · 索引卡",
+      "type": "canvas",
+      "nodeCount": 10,
+      "edgeCount": 0
+    },
+    {
+      "id": "sendMessage 链路 20261016",
+      "title": "② AgentApi（trigger 门面）",
+      "type": "canvas",
+      "nodeCount": 19,
+      "edgeCount": 14
+    },
+    {
       "id": "思考方式 会话记录",
       "title": "学习理解记忆闭环",
       "type": "canvas",
@@ -104,13 +111,6 @@
       "type": "canvas",
       "nodeCount": 31,
       "edgeCount": 11
-    },
-    {
-      "id": "streamMessage链路 20261016",
-      "title": "💡 保活与防抖",
-      "type": "canvas",
-      "nodeCount": 16,
-      "edgeCount": 10
     },
     {
       "id": "A6700",
@@ -129,8 +129,8 @@
   ],
   "excalidraw": [
     {
-      "id": "最优组合推荐接口 20261126",
-      "title": "最优组合推荐接口 20261126",
+      "id": "兑换码定投 20261126",
+      "title": "兑换码定投 20261126",
       "type": "excalidraw",
       "elementCount": -1
     },
@@ -141,14 +141,32 @@
       "elementCount": -1
     },
     {
+      "id": "优惠劵项目规则引擎使用 20261126",
+      "title": "优惠劵项目规则引擎使用 20261126",
+      "type": "excalidraw",
+      "elementCount": -1
+    },
+    {
+      "id": "drools规则引擎的使用 20261126",
+      "title": "drools规则引擎的使用 20261126",
+      "type": "excalidraw",
+      "elementCount": -1
+    },
+    {
+      "id": "最优组合推荐接口 20261126",
+      "title": "最优组合推荐接口 20261126",
+      "type": "excalidraw",
+      "elementCount": -1
+    },
+    {
       "id": "Openfeign底层调用原理梳理 20261127",
       "title": "Openfeign底层调用原理梳理 20261127",
       "type": "excalidraw",
       "elementCount": -1
     },
     {
-      "id": "B站Vlog风景记录 20261127",
-      "title": "B站Vlog风景记录 20261127",
+      "id": "好好休息 20261127",
+      "title": "好好休息 20261127",
       "type": "excalidraw",
       "elementCount": -1
     },
@@ -165,38 +183,20 @@
       "elementCount": -1
     },
     {
-      "id": "功能模块划分",
-      "title": "功能模块划分",
-      "type": "excalidraw",
-      "elementCount": -1
-    },
-    {
-      "id": "好好休息 20261127",
-      "title": "好好休息 20261127",
-      "type": "excalidraw",
-      "elementCount": -1
-    },
-    {
-      "id": "兑换码定投 20261126",
-      "title": "兑换码定投 20261126",
-      "type": "excalidraw",
-      "elementCount": -1
-    },
-    {
-      "id": "drools规则引擎的使用 20261126",
-      "title": "drools规则引擎的使用 20261126",
-      "type": "excalidraw",
-      "elementCount": -1
-    },
-    {
       "id": "优惠劵项目表结构分析 20261126",
       "title": "优惠劵项目表结构分析 20261126",
       "type": "excalidraw",
       "elementCount": -1
     },
     {
-      "id": "优惠劵项目规则引擎使用 20261126",
-      "title": "优惠劵项目规则引擎使用 20261126",
+      "id": "功能模块划分",
+      "title": "功能模块划分",
+      "type": "excalidraw",
+      "elementCount": -1
+    },
+    {
+      "id": "B站Vlog风景记录 20261127",
+      "title": "B站Vlog风景记录 20261127",
       "type": "excalidraw",
       "elementCount": -1
     }
